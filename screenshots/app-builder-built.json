@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Folio",
+      "hasCanvas": false,
+      "bodyTextLen": 824,
+      "bodyTextHash": "687878e85b960a2cc4d0baf592bbe8dc556c8c51ba48eeaf91ab4b351b73f588",
+      "bodyTextPrefix": "Folio APP FOUNDRY FROM A SENTENCE Describe the app. Leave with t",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Folio",
+      "hasCanvas": false,
+      "bodyTextLen": 812,
+      "bodyTextHash": "7260c20e4d74061937cc1dbf2fbdd49ae960efcca7507da556dd8227bd66106e",
+      "bodyTextPrefix": "Folio FROM A SENTENCE Describe the app. Leave with the source. W",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
